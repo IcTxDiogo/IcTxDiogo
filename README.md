@@ -1,98 +1,69 @@
-<h1 align="center">Diogo França dos Santos</h1>
+# Diogo França dos Santos
 
-<p align="center">
-  <a href="https://www.diogo-santos.tech/" target="_blank">🌐 Portfólio</a> •
-  <a href="https://www.linkedin.com/in/diogofrancasantos/" target="_blank">💼 LinkedIn</a>
-</p>
+**Software Engineer · Full Stack · Sistemas complexos**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-42b883?style=flat&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Inertia.js-5A29E4?style=flat&logo=inertia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000?style=flat&logo=next.js&logoColor=white" />
-</p>
+> "Mais do que escrever código, construir soluções."
+
+🌐 Portfólio: <https://fss-consultoria.one/> ·
+💼 LinkedIn: <https://www.linkedin.com/in/diogofranca-dev/> ·
+✉️ Email: <mailto:ictxdiogo@gmail.com>
 
 ---
 
 ## 🇧🇷 Sobre mim
 
-Sou desenvolvedor **Fullstack** com quase 2 anos de experiência profissional usando **PHP, Laravel, Vue.js, Inertia.js**.
+Sou **Software Engineer** com experiência **Full Stack** — APIs, interfaces,
+bancos de dados e deploys — e atuação em **sistemas complexos e legados**:
+regras de negócio entrelaçadas, integrações e dados que precisam continuar
+consistentes enquanto o sistema muda.
 
-Durante esse tempo, participei de várias frentes no desenvolvimento de uma aplicação real e ativa:
+No trabalho profissional, atuo com **PHP, Laravel, Vue.js e Inertia.js**:
+construção e manutenção de sistemas reais e ativos, automação de processos
+manuais, refatorações (Blade → Vue com Inertia, Vue 2 → Vue 3), processos
+assíncronos com filas, diagnóstico via logs de produção e correções em banco
+de dados. Em projetos pessoais, trabalho com **React e Next.js**, com foco
+em componentização e lógica reutilizável.
 
-- 🛠️ **Criação e manutenção de CRUDs**
-- 🐛 Correção de bugs (tanto no backend quanto no frontend)
-- ⚙️ **Automação de processos manuais**, como:
-  - Criação automática de tenants/domínios
-  - Migração de dados entre tenants
-- 🔄 **Refatorações**, como:
-  - Blade → Vue (Inertia)
-  - Vue 2 → Vue 3
-- 🧵 **Processos assíncronos** com filas e jobs
-- 🧩 **Logs de produção** para identificação de erros
-- 🛠️ **Consultas e correções no banco de dados** para resolver falhas
+Como trabalho:
 
-Nos meus projetos pessoais, uso **Next.js + React**, focando em:
+- **Entender antes de construir** — critérios de aceite antes de implementar.
+- **Engenharia assistida por IA** — planejamento, delegação supervisionada,
+  revisão independente e verificação; julgamento humano no centro.
+- **Automação e ferramentas próprias** — validações repetíveis e preservação
+  de contexto.
 
-- 🧱 Componentização escalável
-- ♻️ Deduplicação de código
-- 🧠 Princípios reutilizáveis aplicados também em Vue
+Em estudo (declarado como tal): produtos movidos a IA.
 
-📎 Veja meu portfólio: [www.diogo-santos.tech](https://www.diogo-santos.tech/)  
-📇 Conecte-se comigo no LinkedIn: [diogofrancasantos](https://www.linkedin.com/in/diogofrancasantos/)
+Projetos e processo, com mais detalhe, no portfólio:
+<https://fss-consultoria.one/projects> ·
+<https://fss-consultoria.one/engineering>
 
 ---
 
 ## 🇺🇸 About me
 
-I'm a **Fullstack developer** with almost 2 years of professional experience using **PHP, Laravel, Vue.js, and Inertia.js**.
+I'm a **Software Engineer** with **Full Stack** experience — APIs, interfaces,
+databases, and deploys — working on **complex and legacy systems**:
+intertwined business rules, integrations, and data that must stay consistent
+as the system changes.
 
-During this time, I’ve worked on a wide range of responsibilities, including:
+In professional work, I use **PHP, Laravel, Vue.js, and Inertia.js**:
+building and maintaining real, active systems, automating manual processes,
+refactoring (Blade → Vue with Inertia, Vue 2 → Vue 3), async processing with
+queues, diagnosing via production logs, and database fixes. In personal
+projects, I work with **React and Next.js**, focusing on componentization
+and reusable logic.
 
-- 🛠️ **Building and maintaining CRUDs**
-- 🐛 **Debugging complex issues** in both backend and frontend
-- ⚙️ **Automating manual processes** such as:
-  - Creating tenant domains automatically
-  - Migrating data between existing tenants
-- 🔄 **Code refactoring**, including:
-  - Blade → Vue (with Inertia)
-  - Vue 2 → Vue 3
-- 🧵 Running **background jobs** with queues
-- 🧩 Checking **production logs** for error tracking
-- 🛠️ Querying and fixing **production databases** after crashes
+How I work:
 
-In personal projects, I work with **Next.js + React**, focusing on:
+- **Understand before building** — acceptance criteria before implementation.
+- **AI-assisted engineering** — planning, supervised delegation, independent
+  review, and verification; human judgment at the center.
+- **Automation and own tooling** — repeatable validations and context
+  preservation.
 
-- 🧱 Clean component structure
-- ♻️ Code deduplication
-- 🧠 Reusable logic across both React and Vue
+Ongoing study (stated as such): AI-powered products.
 
-📎 Check out my portfolio: [www.diogo-santos.tech](https://www.diogo-santos.tech/)  
-📇 Connect with me on LinkedIn: [diogofrancasantos](https://www.linkedin.com/in/diogofrancasantos/)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IcTxDiogo&show_icons=true&theme=github_dark" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IcTxDiogo&layout=compact&theme=github_dark" height="150" />
-</p>
-
-<!--
-**IcTxDiogo/IcTxDiogo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects and process, in more detail, on my portfolio:
+<https://fss-consultoria.one/projects> ·
+<https://fss-consultoria.one/engineering>
