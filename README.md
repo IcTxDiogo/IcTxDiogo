@@ -4,7 +4,7 @@
 
 > "Mais do que escrever código, construir soluções."
 
-🌐 Portfólio: <https://fss-consultoria.one/> ·
+🌐 Portfólio: <https://fsslabs.com.br/> ·
 💼 LinkedIn: <https://www.linkedin.com/in/diogofranca-dev/> ·
 ✉️ Email: <mailto:ictxdiogo@gmail.com>
 
@@ -35,8 +35,8 @@ Como trabalho:
 Em estudo (declarado como tal): produtos movidos a IA.
 
 Projetos e processo, com mais detalhe, no portfólio:
-<https://fss-consultoria.one/projects> ·
-<https://fss-consultoria.one/engineering>
+<https://fsslabs.com.br/projects> ·
+<https://fsslabs.com.br/engineering>
 
 ---
 
@@ -65,5 +65,5 @@ How I work:
 Ongoing study (stated as such): AI-powered products.
 
 Projects and process, in more detail, on my portfolio:
-<https://fss-consultoria.one/projects> ·
-<https://fss-consultoria.one/engineering>
+<https://fsslabs.com.br/projects> ·
+<https://fsslabs.com.br/engineering>
